@@ -1,4 +1,4 @@
-Welcome to the Exploration- wiki!
+## Welcome to the Exploration- wiki!
 
 | Sl.no. | Country | Capital |
 | -------|---------|---------|
